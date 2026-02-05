@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="ontawesome" href="https://fontawesome.com/icons/plus?f=classic&s=solid">
+        <title>Document</title>
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <button id="homeBtn">Home</button><button id="menuBtn">manage your to do</button>
+            </nav>
+        </header>
+        <div id="modalOverlay" class="overlay">
+            <div class="modal-content">
+                <h2 style="font-family: 'Ailerons'">New project</h2>
+                <input type="text" id="userInput" placeholder="project name">
+                <button id="confirmBtn">Confirm</button><button id="cancelBtn">Cancel</button>
+            </div>
+        </div>
+
+        <form id="projectFormModal">
+            <div class="form-modal-content">
+                <h2>Nouveau Projet</h2>
+
+            <div class="form-group">
+                <label for="title">Titre</label>
+                <input type="text" id="title" placeholder="Nom du projet..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label>
+                <textarea id="description" rows="3"></textarea>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="dueDate">Échéance</label>
+                    <input type="date" id="dueDate">
+                </div>
+
+                <div class="form-group">
+                    <label for="priority">Priorité</label>
+                    <select id="priority">
+                        <option value="low">Basse</option>
+                        <option value="medium" selected>Moyenne</option>
+                        <option value="high">Haute</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Checklist</label>
+                <div class="checklist-input">
+                    <input type="text" id="checkItem" placeholder="Ajouter une tâche...">
+                    <button type="button" id="addCheckItem">+</button>
+                </div>
+                <ul id="checklistDisplay"></ul>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Notes</label>
+                <textarea id="notes" placeholder="Notes supplémentaires..."></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="button" id="CancelBtn">Annuler</button>
+                <button type="submit" id="ConfirmBtn">Créer le projet</button>
+            </div>
+            </div>
+        </form>
+
+        <div id="content">
+
+        </div>
+        <footer>
+            <p>Code & design by <span>Informatics</span> @2026</p>
+        </footer>
+    </body>
+
+</html>

@@ -1,0 +1,343 @@
+:root {
+  /* Couleurs de fond */
+  --bg-desk: #C6A682;
+  --bg-paper: #FFF9E6;
+  --bg-cork: #9C7248;
+  --bg-grey: #eeeeee;
+
+  /* Couleurs de texte et accents */
+  --text-main: #212121;
+  --accent-blue: #244583;
+  --accent-green: #5E7D4E;
+
+  /* Ombres et détails */
+  --shadow-color: rgba(75, 54, 33, 0.2);
+}
+
+@font-face {
+  font-family: "Ailerons";
+  src: url(./assets/Ailerons-Typeface.otf);
+}
+
+body {
+  background-color: var(--bg-desk);
+  color: var(--text-main);
+  margin: 0px;
+  padding: 0px;
+}
+
+header {
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+nav {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  padding-right: 105px;
+}
+
+nav button {
+  font-family: Ailerons;
+  font-size: 22px;
+  padding: 5px 20px;
+  background-color: var(--accent-blue);
+  border: 1px solid #efefef;
+  border-radius: 30px;
+  color: var(--bg-paper);
+  cursor: pointer;
+}
+
+nav button:hover {
+  font-family: Ailerons;
+  padding: 5px 20px;
+  border: 1px solid var(--accent-blue);
+  border-radius: 30px;
+  background: var(--bg-paper);
+  color: var(--accent-blue);
+  cursor: pointer;
+}
+
+.left {
+  background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.64)), url('./assets/image/font.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-content: end;
+  text-align: end;
+  flex-direction: column;
+  height: 500px;
+  width: 100%;
+}
+
+.left h1 {
+  font-family: Ailerons;
+  font-weight: bold;
+  color: var(--bg-paper);
+  margin-right: 5%;
+  font-style: oblique;
+  font-size: 40px;
+}
+
+.left button {
+  margin-left: 70%;
+  width: 320px;
+  font-family: Ailerons;
+  font-size: 22px;
+  padding: 5px 20px;
+  background-color: var(--accent-blue);
+  border: 1px solid #efefef;
+  border-radius: 30px;
+  color: var(--bg-paper);
+  cursor: pointer;
+  box-shadow: 0 0 20px var(--text-main);
+  transition: all 0.3s ease;
+}
+
+.left button:hover {
+  /* Bordure couleur flamme */
+  box-shadow: 0 0 20px var(--text-main);
+  border: 1px solid var(--accent-blue);
+  border-radius: 30px;
+  background: var(--bg-paper);
+  color: var(--accent-blue);
+}
+
+.conta {
+  padding: 0px 10px 0px 10px;
+  height: 600px;
+  width: 98.5%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: transparent;
+}
+
+.containe {
+  height: 97.5%;
+  width: 18%;
+  background-color: var(--bg-paper);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.containe button {
+  width: 98.5%;
+  height: 40px;
+  margin-top: 10px;
+  font-family: monospace;
+  font-size: 18px;
+  background-color: var(--accent-green);
+  border: 2px solid var(--text-main);
+  border-radius: 20px;
+}
+
+.container {
+  height: 97.5%;
+  padding: 10px;
+  width: 78%;
+  background-color: var(--bg-paper);
+  border-radius: 20px;
+}
+
+.container button {
+  height: 40px;
+  padding: 10px;
+  width: 99.5%;
+  font-family: monospace;
+  font-size: 18px;
+  background-color: var(--bg-grey);
+  border-radius: 20px;
+}
+
+.overlay {
+  display: none;
+  /* Caché par défaut */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(90px);
+  border-radius: 12px;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: var(--bg-cork);
+  margin: 15% auto;
+  padding: 20px;
+  width: 300px;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  position: relative;
+  text-align: center;
+}
+
+#userInput {
+  height: 60px;
+  border-radius: 10px 10px 10px 10px;
+  border: none;
+  margin: 5px;
+  border: 2px solid var(--bg-desk);
+  font-family: monospace;
+  font-size: 18px;
+}
+
+#confirmBtn {
+  padding: 10px;
+  background-color: var(--bg-desk);
+  border: 2px solid var(--bg-paper);
+  border-radius: 10px 10px 10px 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#cancelBtn {
+  padding: 10px;
+  border: 2px solid var(--bg-paper);
+  background-color: var(--bg-desk);
+  border-radius: 10px 10px 10px 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.project-item {
+  width: 98.5%;
+  height: 40px;
+  display: flex;
+  margin-top: 10px;
+  justify-content: space-between;
+  align-items: center;
+  font-family: monospace;
+  font-size: 14px;
+  color: var(--bg-paper);
+  background-color: var(--accent-blue);
+  border: 2px solid var(--text-main);
+  border-radius: 20px;
+}
+
+.project-item button {
+  width: 20%;
+  height: 20px;
+  margin-left: 5px;
+  font-family: monospace;
+  font-size: 13px;
+  background-color: transparent;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.todo-card {
+  background-color: var(--bg-paper);
+  box-shadow: 5px 5px 15px var(--shadow-color);
+  border-left: 4px solid var(--bg-cork);
+  padding: 20px;
+}
+
+#projectFormModal{
+  display: none;
+  /* Caché par défaut */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(90px);
+  border-radius: 12px;
+  z-index: 1000;
+}
+
+.form-modal-content{
+  background-color: var(--bg-cork);
+  margin: .5% auto;
+  padding: 10px;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  position: relative;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group{
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+input,
+textarea,
+select {
+  padding: 8px;
+  border: 2px solid var(--bg-desk);
+  border-radius: 4px;
+  font-family: monospace;
+  margin-top: 10px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#ConfirmBtn {
+  padding: 10px;
+  background-color: var(--bg-desk);
+  border: 2px solid var(--bg-paper);
+  border-radius: 10px 10px 10px 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#CancelBtn {
+  padding: 10px;
+  border: 2px solid var(--bg-paper);
+  background-color: var(--bg-desk);
+  border-radius: 10px 10px 10px 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+footer {
+  font-family: Ailerons;
+  font-weight: bold;
+  text-align: center;
+  margin-right: 5%;
+  font-style: oblique;
+  font-size: 18px;
+}
